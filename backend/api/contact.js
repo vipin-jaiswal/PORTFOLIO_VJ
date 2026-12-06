@@ -6,6 +6,7 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 const ALLOWED_ORIGINS = [
   "https://vipinjaiswal.site",
   "https://www.vipinjaiswal.site",
+    "https://portfolio-vjd.vipin78040.workers.dev",
 ];
 
 module.exports = async (req, res) => {
